@@ -167,6 +167,11 @@ The following properties can be accessed / set directly on the wgt element:
 <wc-grid-table height="80vh" page-size="25" debug></wc-grid-table>
 ```
 
+## Plugins
+
+* [export-plugin](https://github.com/RobertSeidler/wc-grid-table-export-plugin)
+* [marker-input](https://github.com/RobertSeidler/wc-grid-table-marker-input)
+
 ## License
 
 ISC. See [LICENSE](LICENSE).
